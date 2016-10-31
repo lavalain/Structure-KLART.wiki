@@ -5,3 +5,5 @@ Test
 teststrategy
 
 testreport
+
+How to test an android Widget [how to test](https://docs.google.com/document/d/16WlQ53S3spaxvL3xQJi9dmHngt_g3rijWRmxuW3xcLo/edit#heading=h.fc7ik2bjrxu2)
