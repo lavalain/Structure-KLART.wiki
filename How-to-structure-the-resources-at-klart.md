@@ -6,3 +6,7 @@ I have created a documentation repo to put all the info team members need in the
 Each platform has a page with all the related information, links to sketches, links to styleguide.
 and to the most
 
+All the links are to a folder in google drive
+
+teammembers can ad and subtract info from the folder and it gets geattable from the wikipage on github.repo
+
