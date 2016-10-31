@@ -7,3 +7,5 @@ teststrategy
 testreport
 
 How to test an android Widget [how to test](https://docs.google.com/document/d/16WlQ53S3spaxvL3xQJi9dmHngt_g3rijWRmxuW3xcLo/edit#heading=h.fc7ik2bjrxu2)
+
+Template for Cucumber [cucumber template](https://docs.google.com/document/d/1E033zczmgETLStN34t8ABNCDC4F2MPhoEfQw39CB9Bk/edit#heading=h.t7cbl1fjokay)
