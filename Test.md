@@ -5,7 +5,7 @@ Release notes on Android platform [release notes](https://docs.google.com/spread
 
 teststrategy [test strategy](https://docs.google.com/document/d/1v9S4ahB91sfwyTrWsVqztYeOSrD4lQQfqKwAhTkjKrc/edit)
 
-testreport
+testreport [ reports](https://drive.google.com/drive/folders/0BxZc2NiTyGhZWUhyUE4wWVkwNTg)
 
 tips and tricks
 How to test an android Widget [how to test](https://docs.google.com/document/d/16WlQ53S3spaxvL3xQJi9dmHngt_g3rijWRmxuW3xcLo/edit#heading=h.fc7ik2bjrxu2)
