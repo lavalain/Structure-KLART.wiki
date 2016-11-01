@@ -3,7 +3,7 @@
 
 Release notes on Android platform [release notes](https://docs.google.com/spreadsheets/d/1kSyYZnAjLRf_Kcq5S0IwB7M12RDh3Xw3fPFKvQ-19vU/edit#gid=0)
 
-teststrategy
+teststrategy [test strategy](https://docs.google.com/document/d/1v9S4ahB91sfwyTrWsVqztYeOSrD4lQQfqKwAhTkjKrc/edit)
 
 testreport
 
