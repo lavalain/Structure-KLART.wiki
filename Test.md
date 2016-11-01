@@ -2,6 +2,7 @@
 
 
 Release notes on Android platform [release notes](https://docs.google.com/spreadsheets/d/1kSyYZnAjLRf_Kcq5S0IwB7M12RDh3Xw3fPFKvQ-19vU/edit#gid=0)
+
 teststrategy
 
 testreport
