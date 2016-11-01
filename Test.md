@@ -14,3 +14,5 @@ How to test an android Widget [how to test](https://docs.google.com/document/d/1
 Template for Cucumber [cucumber template](https://docs.google.com/document/d/1E033zczmgETLStN34t8ABNCDC4F2MPhoEfQw39CB9Bk/edit#heading=h.t7cbl1fjokay)
 
 [testcases with cucumber](https://docs.google.com/document/d/1cZsPtESa3nTNygOZ_X7xPUTWBoSj5gJV1Ug6cJexqwI/edit)
+
+[fabric](https://fabric.io/schibsted16/android/apps/se.klart.weatherapp/issues?cohort=regular&subFilter=device&time=last-twenty-four-hours&event_type=crash&state=open&build%5B0%5D=2.4.0-beta.1%20%2854%29&deviceModel%5B0%5D=samsung%EF%BF%BDGT-I9195I)
