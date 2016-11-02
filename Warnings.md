@@ -5,5 +5,5 @@ here can you find the documentation about warnings:
 
 ## Warnings for Android
 
-here cab you find the documenation about warnings:
+here can you find the documentation about warnings:
 [warnings for Android](https://drive.google.com/drive/folders/0BxZc2NiTyGhZd0pXcU5QRTVLZUE)
