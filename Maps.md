@@ -7,13 +7,13 @@ Swedenmaps on diffrent platforms goes here.
 
 ### Androidmaps 
 
-link to sketches
+[link to drive](https://drive.google.com/drive/folders/0BxZc2NiTyGhZXzJaQUNLZWpfZGc)
 
 ### ios maps
-links 
+[link to maps](https://drive.google.com/drive/folders/0BxZc2NiTyGhZWjNWb1V2N2NxZWc)
 
 ### webmaps
-links
+[link to webbmaps](https://drive.google.com/drive/folders/0BxZc2NiTyGhZUXJCSktMUGx1N0E)
 
 ## Euoropean maps
 
