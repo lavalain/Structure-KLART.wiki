@@ -9,10 +9,10 @@ Swedenmaps on diffrent platforms goes here.
 
 [link to android maps](https://drive.google.com/drive/folders/0BxZc2NiTyGhZXzJaQUNLZWpfZGc)
 
-### ios maps
+### iOS maps
 [link to ios maps](https://drive.google.com/drive/folders/0BxZc2NiTyGhZWjNWb1V2N2NxZWc)
 
-### webmaps
+### Webbmaps
 [link to webb maps](https://drive.google.com/drive/folders/0BxZc2NiTyGhZUXJCSktMUGx1N0E)
 
 ## Euoropean maps
